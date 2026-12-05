@@ -2,7 +2,7 @@
    El armazón de la app (código, tipografías, iconos) se guarda al instalar.
    Las ilustraciones de img/ NO se precargan: se van guardando en caché
    según se abren los cuentos, para que la primera carga siga siendo ligera. */
-const CACHE = "irati-v6";
+const CACHE = "irati-v7";
 const ASSETS = [
   "./",
   "index.html",
@@ -19,6 +19,7 @@ const ASSETS = [
   "fonts/lato-700-latin.woff2",
   "fonts/sourcecodepro-500-latin-ext.woff2",
   "fonts/sourcecodepro-500-latin.woff2",
+  "icons/coruja.png",
   "icons/favicon-32.png",
   "icons/icon-180.png",
   "icons/icon-192.png",

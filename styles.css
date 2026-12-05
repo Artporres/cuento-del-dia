@@ -40,9 +40,6 @@
   /* --- lectura --- */
   --fs-read:18px; --lh-read:28px;
 
-  /* coruja: marca del sistema */
-  --owl:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill='%23000'%20fill-rule='evenodd'%20d='M3.9%203.4%20L7.2%205.2%20A8.5%208.5%200%200%201%2016.8%205.2%20L20.1%203.4%20L18.9%207.4%20A9.2%209.8%200%201%201%205.1%207.4%20Z%20M9.3%2011.4%20m-2.5%200%20a2.5%202.5%200%201%200%205%200%20a2.5%202.5%200%201%200%20-5%200%20Z%20M14.7%2011.4%20m-2.5%200%20a2.5%202.5%200%201%200%205%200%20a2.5%202.5%200%201%200%20-5%200%20Z%20M12%2013.6%20L13.4%2015.9%20L10.6%2015.9%20Z'/%3E%3C/svg%3E");
-
   --safe-t:env(safe-area-inset-top,0px);
   --safe-b:env(safe-area-inset-bottom,0px);
 }
@@ -105,10 +102,8 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
   font-family:"Crimson Pro",Georgia,serif;font-weight:600;font-size:20px;line-height:26px;
 }
 .topbar__dot{
-  width:22px;height:22px;border-radius:var(--r-full);flex:none;
-  background:var(--primary);
-  -webkit-mask:var(--owl) center/contain no-repeat;mask:var(--owl) center/contain no-repeat;
-  border-radius:0;
+  width:28px;height:28px;flex:none;border-radius:var(--r-sm);
+  background:url("icons/coruja.png") center/cover no-repeat;
 }
 .topbar__actions{display:flex;gap:var(--gutter-xs);align-items:center;margin-left:auto}
 .iconbtn{
@@ -169,8 +164,8 @@ html[data-theme="dark"] .cta:hover{background:var(--primary);filter:brightness(.
   color:var(--on-surface-variant);font-size:14px;line-height:20px;
 }
 .owlnote .mark{
-  width:18px;height:18px;flex:none;margin-top:1px;background:var(--secondary);
-  -webkit-mask:var(--owl) center/contain no-repeat;mask:var(--owl) center/contain no-repeat;
+  width:22px;height:22px;flex:none;border-radius:var(--r-sm);
+  background:url("icons/coruja.png") center/cover no-repeat;
 }
 .streak{
   margin:var(--gutter-md) 0 0;padding-top:var(--gutter-md);
