@@ -1,0 +1,316 @@
+{
+  "estilo": "Children's picture-book illustration for a bedtime story app.\nStyle: warm editorial storybook art, flat gouache and screen-print textures,\nsoft paper grain, gentle hand-drawn linework, slightly naive friendly shapes,\nno harsh outlines, no glossy 3D.\nPalette, used strictly: deep mulberry #5E1736, dusty rose #FFB0CA,\nwoodland moss #376847, sage #9DD3AA, warm linen #FEF8F3, soft ink #1D1B19.\nOne extra muted accent only if the scene truly needs it. No neon, no saturated\nprimaries.\nLight: soft and even, late-evening warmth, no harsh shadows, no high contrast.\nMood: quiet, tender, unhurried — a calm bedtime picture, never frantic or scary.\nComposition: one clear focal subject, generous negative space, small safe margin\nso nothing important touches the edges, horizontal 3:2.\nNo text, no lettering, no numbers, no logos, no frames or borders.",
+  "negativo": "text, letters, words, captions, watermark, signature, logo, frame, border,\nphotorealistic, 3D render, glossy plastic, neon, harsh contrast, scary face,\ncreepy, gore, deformed hands, extra limbs, cluttered background, busy detail",
+  "cuentos": [
+    {
+      "id": "luna-dormida",
+      "titulo": "La luna se quedó dormida",
+      "escena": "A sleeping crescent moon curled up on a cloud above a dark little town, a girl in pyjamas on a doorstep looking up, a line of fireflies climbing the air"
+    },
+    {
+      "id": "caracol-mar",
+      "titulo": "El caracol que quería ver el mar",
+      "escena": "A tiny snail at the top of a sand dune seeing the huge blue sea for the first time, tall marram grass, late afternoon"
+    },
+    {
+      "id": "tres-cerditos",
+      "titulo": "Los tres cerditos",
+      "escena": "Three little pigs standing proudly in front of a small brick house, scattered straw and sticks behind them"
+    },
+    {
+      "id": "ratita-presumida",
+      "titulo": "La ratita presumida",
+      "escena": "An elegant little mouse with a red ribbon on her head sharing cheese at a windowsill with a small scruffy mouse"
+    },
+    {
+      "id": "patito-feo",
+      "titulo": "El patito feo",
+      "escena": "A grey duckling looking into still spring water and seeing a white swan reflected back"
+    },
+    {
+      "id": "liebre-tortuga",
+      "titulo": "La liebre y la tortuga",
+      "escena": "A tortoise sitting at the finish line fanning itself with a leaf while a hare sprints far behind at dusk"
+    },
+    {
+      "id": "leon-raton",
+      "titulo": "El león y el ratón",
+      "escena": "A tiny mouse gnawing the ropes of a net wrapped around a huge calm lion at night"
+    },
+    {
+      "id": "caperucita",
+      "titulo": "Caperucita Roja",
+      "escena": "A girl in a red hooded cape walking a forest path with a basket, tall trunks, a soft grey shape far among the trees"
+    },
+    {
+      "id": "estrella-brillo",
+      "titulo": "La estrella que perdió su brillo",
+      "escena": "A small dim star sitting on a rooftop beside an open window where a sleepless boy leans out"
+    },
+    {
+      "id": "dragon-oscuridad",
+      "titulo": "El dragón que tenía miedo a la oscuridad",
+      "escena": "A big friendly green dragon and a small girl lying on a mountain top looking up at a starry sky"
+    },
+    {
+      "id": "ricitos-oro",
+      "titulo": "Ricitos de Oro y los tres osos",
+      "escena": "A golden curly-haired girl asleep in a tiny bed while three bears peek around the doorframe, gently funny"
+    },
+    {
+      "id": "zapatero-duendes",
+      "titulo": "El zapatero y los duendes",
+      "escena": "Two tiny elves in brand-new clothes dancing on a cobbler's workbench by candlelight at midnight"
+    },
+    {
+      "id": "nina-charcos",
+      "titulo": "La niña que coleccionaba charcos",
+      "escena": "A girl in rubber boots crouching over a huge puddle that reflects the whole evening sky"
+    },
+    {
+      "id": "elefante-bailar",
+      "titulo": "El elefante que no sabía bailar",
+      "escena": "An elephant drumming the ground with its feet while monkeys, snakes and flamingos dance around it in a night jungle"
+    },
+    {
+      "id": "casita-chocolate",
+      "titulo": "La casita de chocolate",
+      "escena": "A gingerbread and chocolate cottage in an autumn forest with two small children at the edge of the clearing"
+    },
+    {
+      "id": "flautista",
+      "titulo": "El flautista de Hamelín",
+      "escena": "A piper in patched colourful clothes playing a flute down a cobbled medieval street, children following in a line"
+    },
+    {
+      "id": "sirena-banera",
+      "titulo": "La sirena de la bañera",
+      "escena": "A mermaid the size of a spoon sitting on the rim of a foamy bathtub, a rubber duck sailing past"
+    },
+    {
+      "id": "sastrecillo",
+      "titulo": "El sastrecillo valiente",
+      "escena": "A tiny tailor perched on a branch dropping a pebble while two huge giants argue below"
+    },
+    {
+      "id": "gato-botas",
+      "titulo": "El gato con botas",
+      "escena": "A confident cat in tall boots and a feathered hat holding a sack, a castle far in the distance"
+    },
+    {
+      "id": "viento-invisible",
+      "titulo": "El viento que quería que lo vieran",
+      "escena": "Laundry, poplar leaves and a windmill all leaning the same way, a girl's hair flying, the wind itself unseen"
+    },
+    {
+      "id": "abuela-hilo-rojo",
+      "titulo": "La abuela y el hilo rojo",
+      "escena": "A grandmother knitting with red wool, a red thread running out of the frame toward a small boy"
+    },
+    {
+      "id": "pinguino-desierto",
+      "titulo": "El pingüino que soñaba con el desierto",
+      "escena": "A penguin standing on a golden sand dune at sunset next to a calm camel"
+    },
+    {
+      "id": "musicos-bremen",
+      "titulo": "Los músicos de Bremen",
+      "escena": "A donkey, a dog, a cat and a rooster stacked on top of each other peering into a lit cottage window at night"
+    },
+    {
+      "id": "arbol-deseos",
+      "titulo": "El árbol de los deseos",
+      "escena": "A huge old tree in a village square covered in small blank paper notes, white blossom falling"
+    },
+    {
+      "id": "nube-llover",
+      "titulo": "La nube que no sabía llover",
+      "escena": "One small round cloud raining hard over a dry yellow valley, a girl dancing in the mud below"
+    },
+    {
+      "id": "topo-sol",
+      "titulo": "El topo que buscaba el sol",
+      "escena": "A mole lifting its face to the midday sun at the mouth of a molehill, a field mouse beside it in a meadow"
+    },
+    {
+      "id": "robot-cuentos",
+      "titulo": "El robot que aprendió a contar cuentos",
+      "escena": "A boxy friendly robot sitting on the edge of a child's bed with most of its lights dimmed, telling a story"
+    },
+    {
+      "id": "ballena-cancion",
+      "titulo": "La ballena que se tragó una canción",
+      "escena": "A whale singing in deep blue water, soft ripples of sound travelling far, other whales as distant silhouettes"
+    },
+    {
+      "id": "conejo-dormir",
+      "titulo": "El conejo que no quería dormir",
+      "escena": "A mother rabbit and a sleepy little rabbit walking through a moonlit meadow past closed flowers"
+    },
+    {
+      "id": "calcetines-perdidos",
+      "titulo": "La fiesta de los calcetines perdidos",
+      "escena": "A ballroom full of odd mismatched socks dancing, seen through the open door of a washing machine"
+    },
+    {
+      "id": "princesa-guisante",
+      "titulo": "La princesa y el guisante",
+      "escena": "A girl perched on top of twenty stacked mattresses in a tall candlelit room, one tiny pea at the bottom"
+    },
+    {
+      "id": "pastorcillo",
+      "titulo": "El pastorcillo y el lobo",
+      "escena": "A shepherd boy shouting from a hillside at dusk, sheep scattered, a distant village with nobody coming"
+    },
+    {
+      "id": "bandidos-monte-pelado",
+      "titulo": "Los bandidos del Monte Pelado",
+      "escena": "Three bandits in black capes and wide-brimmed hats on a night road, facing one small girl who is not afraid"
+    },
+    {
+      "id": "soldadito-plomo",
+      "titulo": "El soldadito de plomo",
+      "escena": "A one-legged tin soldier standing firm in a paper boat floating down a rainy gutter stream"
+    },
+    {
+      "id": "pulgarcito",
+      "titulo": "Pulgarcito",
+      "escena": "A tiny boy dropping white pebbles along a moonlit forest path, six bigger brothers following behind"
+    },
+    {
+      "id": "traje-emperador",
+      "titulo": "El traje nuevo del emperador",
+      "escena": "An emperor parading in his underwear with enormous dignity while one child in the crowd points at him"
+    },
+    {
+      "id": "habichuelas-magicas",
+      "titulo": "Juan y las habichuelas mágicas",
+      "escena": "An enormous beanstalk rising through the clouds from a small cottage garden, a boy starting to climb"
+    },
+    {
+      "id": "bella-durmiente",
+      "titulo": "La Bella Durmiente",
+      "escena": "A castle swallowed by a thick wall of briars and wild roses, one tower window still glowing"
+    },
+    {
+      "id": "lechera",
+      "titulo": "La lechera",
+      "escena": "A milkmaid walking a country road with a pitcher on her head, a daydream of chickens and a calf floating lightly around her"
+    },
+    {
+      "id": "viento-y-sol",
+      "titulo": "El viento y el sol",
+      "escena": "A traveller taking off his cloak on a warm road under a gentle sun, the wind puffing itself out in a corner"
+    },
+    {
+      "id": "cigarra-hormiga",
+      "titulo": "La cigarra y la hormiga",
+      "escena": "An ant and a cicada with a tiny fiddle sharing hot soup by the fire inside a cosy anthill in winter"
+    },
+    {
+      "id": "zorro-uvas",
+      "titulo": "El zorro y las uvas",
+      "escena": "A fox using a long bent reed to pull down a heavy bunch of purple grapes from a vine"
+    },
+    {
+      "id": "principe-rana",
+      "titulo": "El príncipe rana",
+      "escena": "A frog sitting politely on the edge of a plate at a royal dinner table, a princess glancing sideways at it"
+    },
+    {
+      "id": "blancanieves",
+      "titulo": "Blancanieves",
+      "escena": "Seven dwarfs with lanterns standing around a glass bed among snowy trees"
+    },
+    {
+      "id": "aladino",
+      "titulo": "Aladino y la lámpara",
+      "escena": "A boy holding an old oil lamp while an enormous friendly genie unfolds like smoke above him"
+    },
+    {
+      "id": "ali-baba",
+      "titulo": "Alí Babá y los cuarenta ladrones",
+      "escena": "A rock door opening in a cliff face revealing piles of treasure, a woodcutter and his donkey peeking in"
+    },
+    {
+      "id": "rey-midas",
+      "titulo": "El rey Midas",
+      "escena": "A king pulling his hands back from his little daughter, a golden fountain and a golden apple around him"
+    },
+    {
+      "id": "panadera-nubes",
+      "titulo": "La panadera que horneaba nubes",
+      "escena": "A baker pulling fluffy clouds out of a bread oven at dawn, clouds drifting up the chimney"
+    },
+    {
+      "id": "erizo-abrazos",
+      "titulo": "El erizo que quería dar abrazos",
+      "escena": "A hedgehog hugging a tortoise's shell among autumn leaves, both looking delighted"
+    },
+    {
+      "id": "biblioteca-faro",
+      "titulo": "La biblioteca del faro",
+      "escena": "A lighthouse at night with its spiral staircase lined with books, warm light inside, stormy sea outside"
+    },
+    {
+      "id": "truenos-bote",
+      "titulo": "El niño que guardaba truenos en un bote",
+      "escena": "A boy at a window during a thunderstorm holding an open glass jam jar, grinning instead of hiding"
+    },
+    {
+      "id": "semaforo",
+      "titulo": "El semáforo que se aburría",
+      "escena": "A traffic light on a quiet empty corner lit in all three colours at once, one small van stopped below"
+    },
+    {
+      "id": "pulpo-orquesta",
+      "titulo": "El pulpo de la orquesta",
+      "escena": "An octopus playing eight instruments at once on a coral reef stage with a small audience of fish"
+    },
+    {
+      "id": "abuela-pirata",
+      "titulo": "La abuela pirata",
+      "escena": "A grandmother in an armchair wearing a three-cornered pirate hat, a map and a telescope on her lap, a girl beside her"
+    },
+    {
+      "id": "monstruo-armario",
+      "titulo": "El monstruo del armario",
+      "escena": "A shy toothy monster inside a wardrobe playing cards with a boy sitting on the bedroom floor"
+    },
+    {
+      "id": "arbol-paraguas",
+      "titulo": "El árbol que daba paraguas",
+      "escena": "A tree in a village square growing umbrellas instead of fruit, a wooden box of returned umbrellas at its trunk"
+    },
+    {
+      "id": "estrella-de-mar",
+      "titulo": "La estrella de mar que quería subir al cielo",
+      "escena": "A starfish at the surface of a glassy night sea with the whole starry sky reflected around it"
+    },
+    {
+      "id": "tren-medianoche",
+      "titulo": "El tren de medianoche",
+      "escena": "A soft cosy night train with a bear driver and glowing windows, crossing a field of low clouds"
+    },
+    {
+      "id": "oveja-cuenta-ninos",
+      "titulo": "La oveja que contaba niños",
+      "escena": "A sheep in bed counting children who are climbing and playing on a fence instead of jumping over it"
+    },
+    {
+      "id": "reloj-al-reves",
+      "titulo": "El reloj que iba al revés",
+      "escena": "A wall clock with its hands running backwards in a quiet living room, a grandfather and a child looking at it"
+    },
+    {
+      "id": "dinosaurio-parque",
+      "titulo": "El dinosaurio del parque",
+      "escena": "A cement dinosaur slide stretching its neck and walking through an empty playground at night"
+    },
+    {
+      "id": "carta-cien-anos",
+      "titulo": "La carta que tardó cien años",
+      "escena": "An old yellowed envelope found inside a broken wall, dust in the daylight, a builder's hand holding it"
+    }
+  ]
+}

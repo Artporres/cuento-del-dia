@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Irati · Cuento del día</title>
+<meta name="description" content="Un cuento distinto cada noche para leer juntos.">
+<meta name="theme-color" content="#FEF8F3">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Irati">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ============ INICIO ============ -->
+  <section class="view" id="view-home">
+    <header class="topbar">
+      <div class="topbar__brand"><span class="topbar__dot"></span><span>Irati</span></div>
+      <div class="topbar__actions">
+        <button class="iconbtn" id="btn-library" aria-label="Abrir la biblioteca" title="Biblioteca">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h5a3 3 0 0 1 3 3v11a2.5 2.5 0 0 0-2.5-2.5H4Z"/><path d="M20 5h-5a3 3 0 0 0-3 3v11a2.5 2.5 0 0 1 2.5-2.5H20Z"/></svg>
+        </button>
+        <button class="iconbtn" id="btn-settings" aria-label="Abrir los ajustes" title="Ajustes">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.4M12 18.8v2.4M21.2 12h-2.4M5.2 12H2.8M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7M18.5 18.5l-1.7-1.7M7.2 7.2 5.5 5.5"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="home">
+      <p class="home__date t-mono" id="today-date"></p>
+      <h1 class="home__kicker t-display">Tu cuento de esta noche</h1>
+
+      <article class="cover" id="today-card" tabindex="0" role="button" aria-label="Abrir el cuento de esta noche">
+        <div class="plate" id="today-plate"><span class="plate__emoji" id="today-emoji">📖</span></div>
+        <div class="cover__body">
+          <h2 class="cover__title t-title" id="today-title">…</h2>
+          <p class="cover__meta t-mono"><span id="today-time"></span><span class="tags" id="today-tags"></span></p>
+        </div>
+      </article>
+
+      <button class="cta" id="btn-read">Leer el cuento</button>
+
+      <p class="owlnote"><span class="mark"></span><span id="owl-note">La coruja eligió este cuento para Irati.</span></p>
+      <div class="streak" id="streak"></div>
+      <p class="home__hint">Mañana la coruja elegirá otro.</p>
+    </main>
+  </section>
+
+  <!-- ============ BIBLIOTECA ============ -->
+  <section class="view" id="view-library" hidden>
+    <header class="topbar">
+      <button class="iconbtn" data-back aria-label="Volver al inicio">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="topbar__brand"><span>Biblioteca</span></div>
+      <span class="counter" id="lib-counter"></span>
+    </header>
+    <main class="library">
+      <div class="chips">
+        <button class="chip is-on" data-filter="todos">Todos</button>
+        <button class="chip" data-filter="favoritos">Favoritos</button>
+        <button class="chip" data-filter="nuevos">Sin leer</button>
+        <button class="chip" data-filter="leidos">Leídos</button>
+      </div>
+      <div class="grid" id="library-grid"></div>
+      <p class="empty" id="library-empty" hidden></p>
+    </main>
+  </section>
+
+  <!-- ============ LECTOR ============ -->
+  <section class="view" id="view-reader" hidden>
+    <div class="progress"><i id="progress-bar"></i></div>
+    <header class="topbar">
+      <button class="iconbtn" data-back aria-label="Volver">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="topbar__actions">
+        <button class="iconbtn" id="btn-fav" aria-label="Guardar en favoritos" title="Guardar en favoritos">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="star"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8Z"/></svg>
+        </button>
+        <button class="iconbtn" id="btn-textsize" aria-label="Cambiar el tamaño del texto" title="Tamaño del texto">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8 6l5 12M4.8 14h6.4"/><path d="m14 18 3.5-8 3.5 8M15.3 15h4.4"/></svg>
+        </button>
+      </div>
+    </header>
+    <main class="reader" id="reader">
+      <div class="reader__plate"><div class="plate" id="reader-plate"><span class="plate__emoji" id="reader-emoji">📖</span></div></div>
+      <h1 class="reader__title t-display" id="reader-title"></h1>
+      <p class="reader__meta t-mono" id="reader-meta"></p>
+      <div class="reader__text" id="reader-text"></div>
+      <div class="reader__end">
+        <p class="fin">Fin</p>
+        <div class="endbtns">
+          <button class="btn btn--ghost" id="btn-fav2">Guardar en favoritos</button>
+          <button class="btn" id="btn-done">Listo, a dormir</button>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <!-- ============ AJUSTES ============ -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-label="Ajustes">
+      <div class="sheet__grab"></div>
+      <h2>Ajustes</h2>
+
+      <label class="row">
+        <span><strong>Modo noche</strong><small>Colores suaves para la hora de dormir</small></span>
+        <input type="checkbox" id="set-dark" class="switch">
+      </label>
+
+      <div class="row row--col">
+        <span><strong>Tamaño del texto</strong><small>Para leer en voz alta con poca luz</small></span>
+        <div class="seg" id="set-size">
+          <button data-size="s" aria-label="Texto pequeño">A</button>
+          <button data-size="m" class="is-on" aria-label="Texto normal">A</button>
+          <button data-size="l" aria-label="Texto grande">A</button>
+          <button data-size="xl" aria-label="Texto muy grande">A</button>
+        </div>
+      </div>
+
+      <div class="row row--col">
+        <span><strong>El cuento de esta noche</strong><small>La coruja lo elige sola, igual en todos tus dispositivos</small></span>
+        <button class="btn btn--ghost" id="btn-reroll">Pedirle otro cuento a la coruja</button>
+      </div>
+
+      <div class="row row--col">
+        <span><strong>Lecturas guardadas</strong></span>
+        <button class="btn btn--danger" id="btn-reset">Borrar leídos y favoritos</button>
+      </div>
+
+      <p class="sheet__foot">Funciona sin conexión. Añádela a tu pantalla de inicio para abrirla como una app.</p>
+      <button class="btn" id="btn-close-sheet">Cerrar</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+</div>
+
+<script src="stories.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
